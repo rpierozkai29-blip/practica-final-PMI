@@ -1,6 +1,6 @@
 # Sistema de gestión de solicitudes de soporte técnico
 
-Práctica final de desarrollo web en Laravel 13 (PHP 8.3+). Usa autenticación nativa, sin Breeze, y Bootstrap 5 incluido en `public/vendor/bootstrap`, así que no hace falta `npm` ni internet.
+Práctica final de desarrollo web en Laravel. Usa autenticación nativa, sin Breeze, y Bootstrap 5 incluido en `public/vendor/bootstrap`, así que no hace falta `npm` ni internet.
 
 ## Instalación
 
